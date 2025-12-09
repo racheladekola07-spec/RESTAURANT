@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .turkey{
+      width:100%;
+      margin:auto;
+      
+    }
+
+  .header{
+  top:0;
+  right:0;
+  left:0;
+  background-color:white;
+  height:60px;
+  z-index:100;
+  position:fixed;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom: 2px solid rgb(237, 234, 234);
+}
+.download-image{
+  width:50px;
+}
+
+.container{
+  position:relative
+}
+.title{
+  position:absolute;
+  font-size:3em;
+  bottom:400px;
+}
+.description{
+  position:absolute;
+  bottom:0;
+  font-size:3em;
+  color:blue;
+  
+
+}
+
+.order-button{
+  color:white;
+  background-color:rgb(58, 0, 128);
+  padding: 11px 9px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+
+}
+
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="download.png" alt="" class="download-image">
+    <h1>MSDOS</h1>
+    <button class="order-button">Order Msdos Delivery</button>
+  </div>
+  <div class="container">
+    <h2 class="title">Description</h2>
+    <p class="description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto necessitatibus debitis odio nesciunt! Dicta, similique beatae incidunt nisi commodi ea voluptate id voluptas optio quos. Consequatur dignissimos reprehenderit voluptatibus. Eveniet.</p>
+    <img src="pictures/Turkey-roast-12.jpg" alt="" class="turkey">
+  </div>
+  
+</body>
+</html>

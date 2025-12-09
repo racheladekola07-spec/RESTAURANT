@@ -1,0 +1,179 @@
+@font-face{
+  src: url(fonts/PlaywriteDEVA-VariableFont_wght.ttf);
+  font-family:Eni;
+  
+}
+
+
+
+body{
+  background-color:rgb(233, 228, 228);
+  
+  padding-top:50px;
+  
+}
+
+#Intro{
+  background-image:url(pictures/background.jpg);
+  padding:0px 10px 90px 10px;
+  
+}
+
+.welcome-speech{
+  backdrop-filter: blur(200px);
+  
+}
+
+.Welcome-speech-title{
+  backdrop-filter:blur(10px);
+  margin-bottom:30px;
+}
+.Drink-Image-Container{
+  width:200px;
+  vertical-align:top;
+  position:relative;
+  display:inline-block;
+}
+
+.Drink-Image{
+  width:100%;
+  vertical-align:top;
+  display: inline-block;
+}
+.drink-Price{
+  position:absolute;
+  top:3px;
+  right:0;
+}
+.drink-preview{
+  
+  vertical-align:top;
+}
+#Drinks-Container{
+  height: 560px;
+  display: flex;
+  column-gap: 17px;
+  overflow: auto;
+}
+
+main{
+  padding:10px 7px;
+}
+
+.header {
+  font-family: Eni;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: white;
+  height: 50px;
+  z-index: 100;
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgb(237, 234, 234);
+}
+
+main{
+  margin-top:150px;
+}
+
+.download-image{
+  width:50px;
+}
+.order-button{
+  color:white;
+  background-color:rgb(58, 0, 128);
+  height:37px;
+  width:75px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  position:relative;
+
+}
+#order-number {
+  position: absolute;
+  top:-15px;
+  left:-10px;
+  background-color: rgb(255, 210, 126);
+  border-radius:50%;
+  padding:1px 5px;
+  color: purple;
+}
+
+
+
+
+
+.footer-span {
+  font-size: 11px;
+  color: rgb(96, 96, 96);
+  margin-right: 4px;
+  cursor:pointer;
+  
+
+
+}
+#Foods{
+  display:inline-block;
+  width:200px;
+
+}
+#Foods-container{
+  height:510px;
+  display:flex;
+  column-gap:17px;
+  margin-bottom:150px;
+  overflow:auto;
+}
+.Cart-Btn{
+  border:none;
+  color:white;
+  background-color:purple;
+  border-radius:25px;
+  padding:5px 15px;
+  cursor:pointer;
+  
+}
+
+.Cart-Btn:hover{
+  padding: 6px 16px;
+  opacity:0.8;
+}
+
+.Food-Image{
+  width:200px
+}
+.Food-image-container{
+  position:relative;
+}
+.Price{
+  position:absolute;
+  color:white;
+  background-color:black;
+  right:0;
+  top:0px;
+  
+}
+footer{
+  background-color:rgb(255, 249, 249);
+  padding:120px 22px 5px 22px;
+  
+}
+
+footer p{
+  display: flex;
+  flex-direction: row;
+  flex-wrap:wrap;
+  line-height:22px;
+  justify-content:center;
+  
+  
+}
+
+.footer-span:hover{
+  text-decoration:underline;
+
+}
